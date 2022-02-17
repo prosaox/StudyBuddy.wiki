@@ -14,7 +14,7 @@ In Back-end, we are going to use both `NodeJS` and `ExpressJS`.
 `ExpressJS` is a `NodeJS` web application framework. It has been called the de facto standard server framework for `NodeJS`. We need `ExpressJS` to communicate between `ReactJS` and `NodeJS`.
 
 ## Database
-For the database, we are going to use `MongoDB`. `MongoDB` stores data in flexible JSON-like documents. The document model maps to the objects in the application code, making data easy to work with. It is also a distributed database, therefore, horizontal scaling and geographic distribution and built-in and easy to use.
+For the database, we are going to use `MongoDB`. `MongoDB` stores data in flexible JSON-like documents. The document model maps to the objects in the application code, making data easy to work with. It is also a distributed database, therefore, horizontal scaling and geographic distribution are built-in and easy to use.
 
 
 
