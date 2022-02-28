@@ -67,3 +67,13 @@
     * Sprint 2 work progress
     * Sprint 2 jenkins setup
     * Discussion about database structure
+
+# Meeting 6
+| Date| Start | Length
+| --- | --- | --- |
+| 27 Feb, 2022 | 4PM| 1h
+
+* Present: Everyone
+* Discussion:
+    * Backend and database presentation
+    * Discussion about Frontend and testing
