@@ -37,3 +37,33 @@
     * Next milestone tasks
     * Reviewed our git repo for sprint 1
 
+
+# Meeting 4
+| Date| Start | Length
+| --- | --- | --- |
+| 15 Feb, 2022 | 4PM| 30 mins
+
+* Present: Abu Sayeed, Aaron
+* Discussion:
+    * Project Presentation
+
+# Meeting 5
+| Date| Start | Length
+| --- | --- | --- |
+| 19 Feb, 2022 | 4PM| 45 mins
+
+* Present: Abu Sayeed, Hasin, Thomas
+* Discussion:
+    * Sprint 2 discussion
+    * Sprint 2 work distribution
+
+# Meeting 6
+| Date| Start | Length
+| --- | --- | --- |
+| 22 Feb, 2022 | 4PM| 1h 30mins
+
+* Present: Everyone
+* Discussion:
+    * Sprint 2 work progress
+    * Sprint 2 jenkins setup
+    * Discussion about database structure
