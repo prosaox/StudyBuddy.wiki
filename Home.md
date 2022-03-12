@@ -19,4 +19,4 @@ As last year students, having been through 4-5 years of university, the most com
 ![img](https://github.com/prosaox/Study-tool/blob/main/System_Architecture.png)
 
 # Class Diagram
-![img](Class_Diagram.png)
+![img](https://github.com/prosaox/StudyBuddy/blob/main/Class_Diagram.png)
