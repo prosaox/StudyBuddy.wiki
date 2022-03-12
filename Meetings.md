@@ -77,3 +77,23 @@
 * Discussion:
     * Backend and database presentation
     * Discussion about Frontend and testing
+
+# Meeting 7
+| Date| Start | Length
+| --- | --- | --- |
+| 03 Mar, 2022 | 4PM| 1h
+
+* Present: Everyone
+* Discussion:
+    * Backend and database presentation (added features)
+    * Discussion about frontend progression and testing
+
+# Meeting 8
+| Date| Start | Length
+| --- | --- | --- |
+| 08 Mar, 2022 | 4PM| 1h
+
+* Present: Everyone
+* Discussion:
+    * Discussion about dependency issues
+    * Discussion about frontend progression
